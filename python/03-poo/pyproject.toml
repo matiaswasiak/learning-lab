@@ -1,0 +1,20 @@
+[project]
+name = "python-poo-biblioteca"
+version = "1.0.0"
+description = "Sistema de Biblioteca aplicando POO moderna en Python 3.14"
+readme = "README.md"
+authors = [
+    { name = "Matias Wasiak", email = "matiaswasiak@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+biblioteca = "library.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "library"

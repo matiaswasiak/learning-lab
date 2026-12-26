@@ -1,0 +1,3 @@
+Línea 1: Python maneja archivos de texto con UTF-8 explícito.
+Línea 2: Usar `with` garantiza que el archivo se cierre siempre.
+Línea 3: `pathlib.Path` evita errores de barras entre Linux y Windows.

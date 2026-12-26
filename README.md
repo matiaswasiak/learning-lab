@@ -1,0 +1,76 @@
+# Learning Lab — Base de Conocimiento y Proyectos de Ingeniería
+
+Repositorio vivo de aprendizaje, notas estructuradas y proyectos prácticos de **Matías Wasiak**.  
+Diseñado como **fuente de verdad técnica** alineada con la documentación oficial vigente de cada lenguaje y herramienta, con código ejecutable, arquitectura limpia y tests unitarios.
+
+> **Nota para colaboradores y agentes de IA:** antes de agregar o modificar cualquier curso, leer obligatoriamente [`AGENTS.md`](./AGENTS.md).
+
+---
+
+## Mapa de Tracks y Progreso
+
+| Track | Carpeta | Cursos / Contenido | Estado |
+|---|---|---|---|
+| **Python 3.14** | [`python/`](./python/) | `01-fundamentos`, `02-intermedio`, `03-poo` | ✅ Completado (Oleada 1) |
+| **JavaScript (ES2025+)** | [`javascript/`](./javascript/) | Fundamentos, ECMAScript/Scope, Arrays, Asincronismo, POO, Testing | ⏳ Planificado (Oleada 2) |
+| **TypeScript** | [`typescript/`](./typescript/) | Fundamentos, Tipado avanzado y Proyectos | ⏳ Planificado (Oleada 3) |
+| **Backend Node.js** | [`backend-node/`](./backend-node/) | Node Core, Express/MongoDB, Autenticación, GraphQL | ⏳ Planificado (Oleada 3) |
+| **Frontend Web** | [`frontend-web/`](./frontend-web/) | HTML5/CSS moderno, Grid/Flexbox, Animaciones y Preprocesadores | ⏳ Planificado (Oleada 4) |
+| **Frameworks** | [`frameworks/`](./frameworks/) | React 19, Next.js, React Native / Expo, Three.js | ⏳ Planificado (Oleada 4) |
+| **Java** | [`java/`](./java/) | Fundamentos de Java, Tipos de datos y Caja Registradora | ⏳ Planificado (Oleada 5) |
+| **Bootcamp SoyHenry** | [`bootcamp-henry/`](./bootcamp-henry/) | `PI-Pokemon` (proyecto final individual) y material académico | ⏳ Planificado (Oleada 5) |
+| **Docker** | [`docker/`](./docker/) | Contenedores, Multi-stage builds, Docker Compose, Redes | 🗺️ Futuro |
+| **AWS & Cloud** | [`aws/`](./aws/) | IAM, S3, Lambda, Redes, Infraestructura como Código | 🗺️ Futuro |
+
+---
+
+## Track Activo: Python 3.14 (`python/`)
+
+Cada curso es un módulo independiente con su propio `pyproject.toml`, entorno gestionado con [`uv`](https://docs.astral.sh/uv/), lecciones ejecutables y suite de tests con `unittest`.
+
+| # | Curso | Temas principales | Proyectos incluidos | Tests |
+|---|---|---|---|---|
+| 01 | [`python/01-fundamentos`](./python/01-fundamentos/README.md) | Sintaxis, tipos, operadores (walrus), `match/case`, bucles, funciones, archivos y errores | **Gestor de Tareas**, **Máquina de Café** | `unittest` |
+| 02 | [`python/02-intermedio`](./python/02-intermedio/README.md) | Sets, comprehensions, LEGB, `map`/`filter`/`reduce`, stdlib, iteradores/generadores, PEP 758, CSV | **Piedra, Papel o Tijera**, **Población Mundial (CSV + matplotlib)** | `unittest` |
+| 03 | [`python/03-poo`](./python/03-poo/README.md) | Clases, encapsulación (`@property`), herencia, polimorfismo, `ABC`, `Protocol`, `@classmethod`/`@staticmethod`, persistencia JSON | **Sistema de Biblioteca POO** | `unittest` |
+
+### Cómo correr cualquier curso de Python
+
+```bash
+# Ejemplo con 01-fundamentos
+cd python/01-fundamentos
+uv sync
+uv run python -m unittest discover -s tests -v
+
+# Ejemplo con 02-intermedio
+cd python/02-intermedio
+uv sync
+uv run python -m unittest discover -s tests -v
+uv run python -m projects.world_population --country Argentina
+
+# Ejemplo con 03-poo
+cd python/03-poo
+uv sync
+uv run python -m unittest discover -s tests -v
+uv run python -m library --demo
+```
+
+---
+
+## Convención de estructura
+
+Todos los cursos siguen el mismo esquema base (plantilla en [`_templates/course-template/`](./_templates/course-template/)):
+
+```text
+<track>/<NN>-<nombre-curso>/
+├── README.md            # Guía de estudio, índice y comandos del curso
+├── pyproject.toml       # (o package.json / compose.yaml / pom.xml según el stack)
+├── lessons/             # Scripts numerados por tema, con enlaces a docs oficiales
+├── projects/            # Proyectos prácticos separando lógica de dominio y CLI/UI
+└── tests/               # Tests automatizados
+```
+
+---
+
+## Hoja de ruta futura: Portal web de estudio
+Toda la documentación de este repositorio está escrita en **Markdown estándar y navegable**, lista para publicarse gratuitamente en el futuro como sitio web académico con **GitHub Pages** (MkDocs Material o VitePress) sin reescribir contenido.

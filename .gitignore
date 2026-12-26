@@ -1,0 +1,51 @@
+# ============================================================
+# Reglas globales de Learning Lab (Multi-lenguaje)
+# ============================================================
+
+# Secretos y entorno (NUNCA commitear)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+credentials.json
+
+# SO y editores
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/settings.json
+.idea/
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# JavaScript / TypeScript / Frameworks
+node_modules/
+.next/
+.nuxt/
+.turbo/
+out/
+coverage/
+*.tsbuildinfo
+
+# Java
+*.class
+target/
+.gradle/
+
+# Salidas generadas de ejercicios y gráficos
+**/output/*.png
+**/temp_*.txt
+**/temp_*.csv

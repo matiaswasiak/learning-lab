@@ -1,0 +1,73 @@
+{
+  "nombre": "Learning Lab Biblioteca",
+  "usuarios": [
+    {
+      "tipo": "profesor",
+      "nombre": "Felipe",
+      "cedula": "12321312321",
+      "libros_prestados": [],
+      "limite_libros": null
+    },
+    {
+      "tipo": "estudiante",
+      "nombre": "Ana María López",
+      "cedula": "1001234567",
+      "libros_prestados": [],
+      "limite_libros": 3,
+      "carrera": "Ingeniería de Sistemas"
+    },
+    {
+      "tipo": "estudiante",
+      "nombre": "Carlos Andrés Ruiz",
+      "cedula": "1001234568",
+      "libros_prestados": [],
+      "limite_libros": 3,
+      "carrera": "Medicina"
+    }
+  ],
+  "libros": [
+    {
+      "tipo": "fisico",
+      "titulo": "Cien Años de Soledad",
+      "autor": "Gabriel García Márquez",
+      "isbn": "9780307474728",
+      "disponible": true,
+      "veces_prestado": 0
+    },
+    {
+      "tipo": "fisico",
+      "titulo": "El Principito",
+      "autor": "Antoine de Saint-Exupéry",
+      "isbn": "9780156012195",
+      "disponible": true,
+      "veces_prestado": 0
+    },
+    {
+      "tipo": "fisico",
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "isbn": "9780451524935",
+      "disponible": true,
+      "veces_prestado": 0
+    },
+    {
+      "tipo": "electronico",
+      "titulo": "Clean Code",
+      "autor": "Robert C. Martin",
+      "isbn": "9780132350884",
+      "disponible": true,
+      "veces_prestado": 0,
+      "duracion": "anual"
+    },
+    {
+      "tipo": "electronico",
+      "titulo": "Fluent Python",
+      "autor": "Luciano Ramalho",
+      "isbn": "9781492056355",
+      "disponible": true,
+      "veces_prestado": 0,
+      "duracion": "ilimitado"
+    }
+  ],
+  "fecha_guardado": "2026-12-26T00:00:00+00:00"
+}

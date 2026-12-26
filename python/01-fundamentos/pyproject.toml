@@ -1,0 +1,13 @@
+[project]
+name = "python-fundamentos"
+version = "1.0.0"
+description = "Fundamentos de Python 3.14 — guía práctica, proyectos y tests"
+readme = "README.md"
+authors = [
+    { name = "Matias Wasiak", email = "matiaswasiak@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[tool.uv]
+package = false

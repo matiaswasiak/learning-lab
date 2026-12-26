@@ -1,0 +1,15 @@
+[project]
+name = "python-intermedio"
+version = "1.0.0"
+description = "Guía práctica, referencia de Python 3.14 y proyectos del curso de Python Intermedio"
+readme = "README.md"
+authors = [
+    { name = "Matias Wasiak", email = "matiaswasiak@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+]
+
+[tool.uv]
+package = false
