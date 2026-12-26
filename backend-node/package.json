@@ -1,0 +1,13 @@
+{
+  "name": "@learning-lab/backend-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Track de Backend Node.js 24 LTS (Core, HTTP/REST, Auth/Seguridad y GraphQL).",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test \"*/tests/*.test.js\""
+  }
+}

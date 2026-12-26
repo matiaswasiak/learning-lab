@@ -1,0 +1,77 @@
+# Esquema SDL del proyecto CRMGraphQL (referencia Schema-first)
+
+type Usuario {
+  id: ID!
+  nombre: String!
+  email: String!
+}
+
+type Producto {
+  id: ID!
+  nombre: String!
+  existencia: Int!
+  precio: Float!
+}
+
+type Cliente {
+  id: ID!
+  nombre: String!
+  empresa: String!
+  email: String!
+  vendedorId: ID!
+}
+
+type PedidoItem {
+  productoId: ID!
+  cantidad: Int!
+  precioUnitario: Float!
+}
+
+enum EstadoPedido {
+  PENDIENTE
+  COMPLETADO
+  CANCELADO
+}
+
+type Pedido {
+  id: ID!
+  clienteId: ID!
+  vendedorId: ID!
+  items: [PedidoItem!]!
+  total: Float!
+  estado: EstadoPedido!
+}
+
+input NuevoProductoInput {
+  nombre: String!
+  existencia: Int!
+  precio: Float!
+}
+
+input NuevoClienteInput {
+  nombre: String!
+  empresa: String!
+  email: String!
+}
+
+input PedidoItemInput {
+  productoId: ID!
+  cantidad: Int!
+}
+
+input NuevoPedidoInput {
+  clienteId: ID!
+  items: [PedidoItemInput!]!
+}
+
+type Query {
+  obtenerProductos: [Producto!]!
+  obtenerClientesVendedor: [Cliente!]!
+  obtenerPedidosVendedor: [Pedido!]!
+}
+
+type Mutation {
+  nuevoProducto(input: NuevoProductoInput!): Producto!
+  nuevoCliente(input: NuevoClienteInput!): Cliente!
+  nuevoPedido(input: NuevoPedidoInput!): Pedido!
+}

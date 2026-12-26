@@ -13,8 +13,8 @@ Diseñado como **fuente de verdad técnica** alineada con la documentación ofic
 |---|---|---|---|
 | **Python 3.14** | [`python/`](./python/) | `01-fundamentos`, `02-intermedio`, `03-poo` | ✅ Completado (Oleada 1) |
 | **JavaScript (ES2025+)** | [`javascript/`](./javascript/README.md) | `01-fundamentos`, `02-ecmascript-y-scope`, `03-arrays-y-estructuras`, `04-asincronismo`, `05-poo`, `06-testing` | ✅ Completado (Oleada 2) |
-| **TypeScript** | [`typescript/`](./typescript/) | Fundamentos, Tipado avanzado y Proyectos | ⏳ Planificado (Oleada 3) |
-| **Backend Node.js** | [`backend-node/`](./backend-node/) | Node Core, Express/MongoDB, Autenticación, GraphQL | ⏳ Planificado (Oleada 3) |
+| **TypeScript 6.0** | [`typescript/`](./typescript/README.md) | `01-fundamentos`, `02-tipado-avanzado-y-genericos`, `03-arquitectura-y-proyectos` | ✅ Completado (Oleada 3) |
+| **Backend Node.js 24** | [`backend-node/`](./backend-node/README.md) | `01-node-core-y-streams`, `02-http-y-arquitectura-rest`, `03-autenticacion-y-seguridad`, `04-graphql-y-crm` | ✅ Completado (Oleada 3) |
 | **Frontend Web** | [`frontend-web/`](./frontend-web/) | HTML5/CSS moderno, Grid/Flexbox, Animaciones y Preprocesadores | ⏳ Planificado (Oleada 4) |
 | **Frameworks** | [`frameworks/`](./frameworks/) | React 19, Next.js, React Native / Expo, Three.js | ⏳ Planificado (Oleada 4) |
 | **Java** | [`java/`](./java/) | Fundamentos de Java, Tipos de datos y Caja Registradora | ⏳ Planificado (Oleada 5) |
@@ -63,6 +63,29 @@ uv run python -m library --demo
 
 ```bash
 cd javascript
+node --test "*/tests/*.test.js"
+```
+
+---
+
+## Track Activo: TypeScript 6.0 (`typescript/`)
+
+3 módulos en **TypeScript 6.0 estricto** (`strict`, `erasableSyntaxOnly`, `verbatimModuleSyntax`) ejecutables nativamente en **Node.js 24** sin compilación previa, incluyendo los proyectos **Car Dealership** y **Pokédex** (`HttpAdapter` + paginación + caché) y **8 tests con `node:test`**.
+
+```bash
+cd typescript
+tsc --noEmit
+node --test "*/tests/*.test.ts"
+```
+
+---
+
+## Track Activo: Backend Node.js 24 (`backend-node/`)
+
+4 módulos en **ESM nativo (`node:*`)** con cero dependencias externas: Node Core/Streams (`pipeline` + Web Streams), **Chat API** REST por capas (`node:http` con protección `413`), **Auth Service** (`scrypt` + `timingSafeEqual` + JWT HS256 + rotación de refresh tokens + RBAC + rate limit) y **CRM GraphQL** (SDL + DataLoader N+1 + stock atómico), validados con **11 tests de integración**.
+
+```bash
+cd backend-node
 node --test "*/tests/*.test.js"
 ```
 
