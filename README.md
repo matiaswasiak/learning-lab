@@ -12,7 +12,7 @@ Diseñado como **fuente de verdad técnica** alineada con la documentación ofic
 | Track | Carpeta | Cursos / Contenido | Estado |
 |---|---|---|---|
 | **Python 3.14** | [`python/`](./python/) | `01-fundamentos`, `02-intermedio`, `03-poo` | ✅ Completado (Oleada 1) |
-| **JavaScript (ES2025+)** | [`javascript/`](./javascript/) | Fundamentos, ECMAScript/Scope, Arrays, Asincronismo, POO, Testing | ⏳ Planificado (Oleada 2) |
+| **JavaScript (ES2025+)** | [`javascript/`](./javascript/README.md) | `01-fundamentos`, `02-ecmascript-y-scope`, `03-arrays-y-estructuras`, `04-asincronismo`, `05-poo`, `06-testing` | ✅ Completado (Oleada 2) |
 | **TypeScript** | [`typescript/`](./typescript/) | Fundamentos, Tipado avanzado y Proyectos | ⏳ Planificado (Oleada 3) |
 | **Backend Node.js** | [`backend-node/`](./backend-node/) | Node Core, Express/MongoDB, Autenticación, GraphQL | ⏳ Planificado (Oleada 3) |
 | **Frontend Web** | [`frontend-web/`](./frontend-web/) | HTML5/CSS moderno, Grid/Flexbox, Animaciones y Preprocesadores | ⏳ Planificado (Oleada 4) |
@@ -53,6 +53,17 @@ cd python/03-poo
 uv sync
 uv run python -m unittest discover -s tests -v
 uv run python -m library --demo
+```
+
+---
+
+## Track Activo: JavaScript Moderno (`javascript/`)
+
+6 módulos en **ESM nativo (Node.js 24)** con características ES2023–ES2025 (`Set` methods, `Object.groupBy`, `toSorted`, `structuredClone`, `Promise.withResolvers`, `AbortSignal.timeout`) y **22 tests con `node:test`** (cero dependencias externas).
+
+```bash
+cd javascript
+node --test "*/tests/*.test.js"
 ```
 
 ---
