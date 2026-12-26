@@ -1,0 +1,13 @@
+{
+  "name": "@learning-lab/bootcamp-henry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Track académico de SoyHenry: algoritmos, estructuras de datos y PI-Pokemon modernizado.",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test \"*/tests/*.test.js\""
+  }
+}

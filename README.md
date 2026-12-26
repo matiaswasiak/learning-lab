@@ -17,8 +17,8 @@ Diseñado como **fuente de verdad técnica** alineada con la documentación ofic
 | **Backend Node.js 24** | [`backend-node/`](./backend-node/README.md) | `01-node-core-y-streams`, `02-http-y-arquitectura-rest`, `03-autenticacion-y-seguridad`, `04-graphql-y-crm` | ✅ Completado (Oleada 3) |
 | **Frontend Web (HTML5/CSS)** | [`frontend-web/`](./frontend-web/README.md) | `01-html5-semantico-y-accesibilidad`, `02-layout-moderno-grid-flexbox-y-container-queries`, `03-arquitectura-css-animaciones-y-preprocesadores` | ✅ Completado (Oleada 4) |
 | **Frameworks** | [`frameworks/`](./frameworks/README.md) | `01-react-19`, `02-nextjs-app-router`, `03-react-native-expo`, `04-threejs-3d` | ✅ Completado (Oleada 4) |
-| **Java** | [`java/`](./java/) | Fundamentos de Java, Tipos de datos y Caja Registradora | ⏳ Planificado (Oleada 5) |
-| **Bootcamp SoyHenry** | [`bootcamp-henry/`](./bootcamp-henry/) | `PI-Pokemon` (proyecto final individual) y material académico | ⏳ Planificado (Oleada 5) |
+| **Java 25 LTS** | [`java/`](./java/README.md) | `01-fundamentos-y-poo`, `02-estructuras-de-datos`, `03-caja-registradora` | ✅ Completado (Oleada 5) |
+| **Bootcamp SoyHenry** | [`bootcamp-henry/`](./bootcamp-henry/README.md) | `01-algoritmos-y-fundamentos`, `02-pi-pokemon` (proyecto final individual) | ✅ Completado (Oleada 5) |
 | **Docker** | [`docker/`](./docker/) | Contenedores, Multi-stage builds, Docker Compose, Redes | 🗺️ Futuro |
 | **AWS & Cloud** | [`aws/`](./aws/) | IAM, S3, Lambda, Redes, Infraestructura como Código | 🗺️ Futuro |
 
@@ -108,6 +108,30 @@ node --test "*/tests/*.test.js"
 
 ```bash
 cd frameworks
+node --test "*/tests/*.test.js"
+```
+
+---
+
+## Track Activo: Java 25 LTS (`java/`)
+
+3 módulos ejecutables directamente con **OpenJDK 25 (JEP 458)** usando `record`, `sealed interface`, Pattern Matching en `switch`, genéricos y `BigDecimal` (Monedero, Interés Compuesto, Estructuras de Datos y **Caja Registradora**), validados con **11 assertions (`java -ea`)**.
+
+```bash
+cd java
+java -ea 01-fundamentos-y-poo/tests/FundamentosTest.java
+java -ea 02-estructuras-de-datos/tests/EstructurasTest.java
+java -ea 03-caja-registradora/tests/CajaRegistradoraTest.java
+```
+
+---
+
+## Track Activo: Bootcamp SoyHenry (`bootcamp-henry/`)
+
+Síntesis de algoritmos/estructuras de datos (`FT-M1`) y versión modernizada, limpia y ejecutable offline del proyecto final individual de graduación **[`PI-Pokemon`](./bootcamp-henry/02-pi-pokemon/README.md)** (2022 → 2026), validados con **3 tests con `node:test`**.
+
+```bash
+cd bootcamp-henry
 node --test "*/tests/*.test.js"
 ```
 
