@@ -1,0 +1,42 @@
+// Lección 03 — Dart Sass moderno (`@use` y `sass:map`, sin `@import` deprecado).
+// Documentación oficial: https://sass-lang.com/documentation/at-rules/use/
+//
+// En 2026: variables dinámicas, nesting y color-mix ya existen en CSS nativo.
+// Sass sigue aportando valor en design systems grandes con mapas, loops y mixins.
+
+@use 'sass:map';
+
+$button-variants: (
+  'primary': (
+    'bg': #2563eb,
+    'fg': #ffffff,
+  ),
+  'danger': (
+    'bg': #dc2626,
+    'fg': #ffffff,
+  ),
+);
+
+@mixin button-variant($name) {
+  $palette: map.get($button-variants, $name);
+  background-color: map.get($palette, 'bg');
+  color: map.get($palette, 'fg');
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  border: 0;
+  cursor: pointer;
+
+  &--primary {
+    @include button-variant('primary');
+  }
+
+  &--danger {
+    @include button-variant('danger');
+  }
+}

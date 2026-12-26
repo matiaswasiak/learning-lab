@@ -1,0 +1,50 @@
+/*
+ * Lección 02 — Animaciones y Transiciones GPU-friendly con `prefers-reduced-motion`.
+ * Documentación oficial:
+ * - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations
+ * - https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+ *
+ * Regla de rendimiento: animar exclusivamente `transform` y `opacity` evita recalcular
+ * layout (reflow) y repaint en el hilo principal.
+ */
+
+@keyframes pulse-badge {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+}
+
+.action-button {
+  transition:
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 180ms ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.live-indicator {
+  animation: pulse-badge 2s ease-in-out infinite;
+}
+
+/* Accesibilidad obligatoria: respetar la preferencia del sistema operativo */
+@media (prefers-reduced-motion: reduce) {
+  .action-button {
+    transition: none;
+  }
+
+  .live-indicator {
+    animation: none;
+  }
+}

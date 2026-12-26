@@ -1,0 +1,13 @@
+{
+  "name": "@learning-lab/frameworks",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Track de React 19, Next.js App Router, React Native / Expo y Three.js con lógica pura testeable.",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test \"*/tests/*.test.js\""
+  }
+}

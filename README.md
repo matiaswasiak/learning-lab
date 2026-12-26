@@ -15,8 +15,8 @@ Diseñado como **fuente de verdad técnica** alineada con la documentación ofic
 | **JavaScript (ES2025+)** | [`javascript/`](./javascript/README.md) | `01-fundamentos`, `02-ecmascript-y-scope`, `03-arrays-y-estructuras`, `04-asincronismo`, `05-poo`, `06-testing` | ✅ Completado (Oleada 2) |
 | **TypeScript 6.0** | [`typescript/`](./typescript/README.md) | `01-fundamentos`, `02-tipado-avanzado-y-genericos`, `03-arquitectura-y-proyectos` | ✅ Completado (Oleada 3) |
 | **Backend Node.js 24** | [`backend-node/`](./backend-node/README.md) | `01-node-core-y-streams`, `02-http-y-arquitectura-rest`, `03-autenticacion-y-seguridad`, `04-graphql-y-crm` | ✅ Completado (Oleada 3) |
-| **Frontend Web** | [`frontend-web/`](./frontend-web/) | HTML5/CSS moderno, Grid/Flexbox, Animaciones y Preprocesadores | ⏳ Planificado (Oleada 4) |
-| **Frameworks** | [`frameworks/`](./frameworks/) | React 19, Next.js, React Native / Expo, Three.js | ⏳ Planificado (Oleada 4) |
+| **Frontend Web (HTML5/CSS)** | [`frontend-web/`](./frontend-web/README.md) | `01-html5-semantico-y-accesibilidad`, `02-layout-moderno-grid-flexbox-y-container-queries`, `03-arquitectura-css-animaciones-y-preprocesadores` | ✅ Completado (Oleada 4) |
+| **Frameworks** | [`frameworks/`](./frameworks/README.md) | `01-react-19`, `02-nextjs-app-router`, `03-react-native-expo`, `04-threejs-3d` | ✅ Completado (Oleada 4) |
 | **Java** | [`java/`](./java/) | Fundamentos de Java, Tipos de datos y Caja Registradora | ⏳ Planificado (Oleada 5) |
 | **Bootcamp SoyHenry** | [`bootcamp-henry/`](./bootcamp-henry/) | `PI-Pokemon` (proyecto final individual) y material académico | ⏳ Planificado (Oleada 5) |
 | **Docker** | [`docker/`](./docker/) | Contenedores, Multi-stage builds, Docker Compose, Redes | 🗺️ Futuro |
@@ -86,6 +86,28 @@ node --test "*/tests/*.test.ts"
 
 ```bash
 cd backend-node
+node --test "*/tests/*.test.js"
+```
+
+---
+
+## Track Activo: Frontend Web Moderno (`frontend-web/`)
+
+3 módulos de HTML5 semántico/WCAG 2.2 y CSS Baseline 2025/2026 (`Popover API`, Grid intrínseco, `subgrid`, Container Queries `@container`, `:has()`, `@layer`, Native Nesting, Anchor Positioning, `prefers-reduced-motion` y Dart Sass `@use`), validados con **6 tests con `node:test`**.
+
+```bash
+cd frontend-web
+node --test "*/tests/*.test.js"
+```
+
+---
+
+## Track Activo: Frameworks (`frameworks/`)
+
+4 módulos con arquitectura desacoplada (lógica pura de dominio testeable + patrones oficiales 2026): **React 19** (`useActionState`, `useOptimistic`, `use`), **Next.js App Router** (RSC + Server Actions + `revalidateTag`), **React Native / Expo** (New Architecture Fabric + TurboModules) y **Three.js** (`WebGPURenderer`, TSL y `.dispose()`), validados con **8 tests con `node:test`**.
+
+```bash
+cd frameworks
 node --test "*/tests/*.test.js"
 ```
 

@@ -1,0 +1,92 @@
+<!doctype html>
+<!--
+  Lección 01 — HTML5 Semántico, Accesibilidad (WCAG 2.2) y Popover API nativa.
+  Documentación oficial:
+  - https://developer.mozilla.org/en-US/docs/Web/Accessibility
+  - https://developer.mozilla.org/en-US/docs/Web/API/Popover_API
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML5 Semántico y Accesibilidad</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, sans-serif;
+      }
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+      }
+      .skip-link:focus {
+        position: static;
+        display: inline-block;
+        padding: 0.5rem 1rem;
+      }
+      main {
+        max-width: 48rem;
+        margin-inline: auto;
+        padding: 1.5rem;
+      }
+      .field {
+        display: grid;
+        gap: 0.35rem;
+        margin-block-end: 1rem;
+      }
+      .field:has(input:user-invalid) input {
+        outline: 2px solid crimson;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <header>
+      <nav aria-label="Navegación principal">
+        <a href="#contenido-principal">Inicio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main id="contenido-principal">
+      <article>
+        <h1>Accesibilidad y Semántica Moderna</h1>
+        <p>
+          Usar elementos semánticos nativos entrega navegación por teclado y compatibilidad con
+          lectores de pantalla sin JavaScript adicional.
+        </p>
+
+        <!-- Popover API nativa (sin JS para top-layer ni cierre con Escape/click afuera) -->
+        <button type="button" popovertarget="ayuda-teclado">Ver atajos de teclado</button>
+        <div id="ayuda-teclado" popover>
+          <h2>Atajos accesibles</h2>
+          <p>Usa <kbd>Tab</kbd> para recorrer controles y <kbd>Esc</kbd> para cerrar este panel.</p>
+        </div>
+      </article>
+
+      <section id="contacto" aria-labelledby="titulo-contacto">
+        <h2 id="titulo-contacto">Formulario accesible</h2>
+        <form>
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              autocomplete="email"
+              aria-describedby="email-ayuda"
+            />
+            <small id="email-ayuda">Nunca compartiremos tu dirección con terceros.</small>
+          </div>
+          <button type="submit">Suscribirse</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Learning Lab — Referencia HTML5</p>
+    </footer>
+  </body>
+</html>

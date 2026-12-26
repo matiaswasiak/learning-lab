@@ -1,0 +1,70 @@
+/*
+ * Lección 01 — Grid intrínseco, Subgrid, Container Queries y `:has()`.
+ * Documentación oficial:
+ * - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+ * - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries
+ */
+
+@layer reset, tokens, layout, components;
+
+@layer tokens {
+  :root {
+    --space-md: clamp(1rem, 2vw, 1.75rem);
+    --title-size: clamp(1.4rem, 1.1rem + 1.5vw, 2.25rem);
+    --surface: #ffffff;
+    --border: #e2e8f0;
+  }
+}
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+}
+
+@layer layout {
+  .catalog-grid {
+    display: grid;
+    gap: var(--space-md);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    padding: var(--space-md);
+  }
+
+  .card-shell {
+    container-name: card;
+    container-type: inline-size;
+  }
+}
+
+@layer components {
+  .card {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--surface);
+
+    & h2 {
+      font-size: var(--title-size);
+      margin: 0;
+    }
+  }
+
+  /* Selector relacional `:has()` destaca tarjetas con insignia destacada */
+  .card:has(.badge-featured) {
+    border-color: #2563eb;
+  }
+
+  /* Container Query: la tarjeta cambia su layout según su propio ancho, no el viewport */
+  @container card (inline-size >= 28rem) {
+    .card {
+      grid-template-columns: 1fr 2fr;
+      grid-template-rows: subgrid;
+      align-items: center;
+    }
+  }
+}

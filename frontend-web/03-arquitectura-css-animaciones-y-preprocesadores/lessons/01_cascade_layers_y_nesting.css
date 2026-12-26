@@ -1,0 +1,44 @@
+/*
+ * Lección 01 — Cascade Layers (`@layer`), Native CSS Nesting y Anchor Positioning.
+ * Documentación oficial:
+ * - https://developer.mozilla.org/en-US/docs/Web/CSS/@layer
+ * - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting
+ * - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning
+ */
+
+@layer reset, base, components, utilities;
+
+@layer components {
+  .menu-trigger {
+    anchor-name: --menu-anchor;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+
+    &:hover {
+      background-color: color-mix(in oklch, currentColor 10%, transparent);
+    }
+
+    &:focus-visible {
+      outline: 2px solid #2563eb;
+      outline-offset: 2px;
+    }
+  }
+
+  .menu-dropdown {
+    position: fixed;
+    position-anchor: --menu-anchor;
+    position-area: bottom span-right;
+    margin-block-start: 0.35rem;
+  }
+}
+
+@layer utilities {
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
