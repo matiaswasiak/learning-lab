@@ -10,7 +10,7 @@ Base de conocimiento teórico-práctica consolidada desde las notas de estudio d
 |---|---|---|---|
 | 01 | [`01-git-y-github`](./01-git-y-github/README.md) | Git profesional, ramas, merge/conflictos, SSH (Ed25519), Pull Requests, forks, `stash`, `reflog` y `grep` | ✅ Completado (Tanda A) |
 | 02 | [`02-arquitectura-y-calidad`](./02-arquitectura-y-calidad/README.md) | Fundamentos de Arquitectura de Software (Ley de Conway, estilos monolíticos vs distribuidos, caso evolutivo) + Buenas Prácticas, SOLID, Patrones y TDD | ✅ Completado (Tanda A) |
-| 03 | `03-cs-algoritmos-y-redes` | Redes Informáticas, Algoritmos, Ordenamiento, Pensamiento Computacional (Python) y Programación Estructurada | ⏳ Planificado (Tanda B) |
+| 03 | [`03-cs-algoritmos-y-redes`](./03-cs-algoritmos-y-redes/README.md) | Redes Informáticas (OSI/TCP-IP, subnetting, Cisco IOS), Algoritmos/Ordenamiento/Big-O y Pensamiento Computacional (Python/Lógica) | ✅ Completado (Tanda B) |
 | 04 | [`04-automatizaciones`](./04-automatizaciones/README.md) | Workflows con **n8n + IA** (enrutamiento por intención, análisis de sentimiento, producción) + **RPA y Análisis de Negocios** (As-Is/To-Be, FTE, PDD) | ✅ Completado (Tanda A) |
 | 05 | `05-web-js-y-react` | Apuntes integrados de JS, Asincronismo, Frontend, Sistemas de Diseño, Diseño para Programadores y React | ⏳ Planificado (Tanda C) |
-| 06 | `06-otros-lenguajes` | Referencia histórica y conceptual de C, C++, PHP y Ruby POO | ⏳ Planificado (Tanda B) |
+| 06 | [`06-otros-lenguajes`](./06-otros-lenguajes/README.md) | Referencia actualizada de **C23 / C++23**, **PHP 8.4** y **Ruby 3.4 POO** | ✅ Completado (Tanda B) |
