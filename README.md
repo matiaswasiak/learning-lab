@@ -11,7 +11,7 @@ Diseñado como **fuente de verdad técnica** alineada con la documentación ofic
 
 | Track | Carpeta | Cursos / Contenido | Estado |
 |---|---|---|---|
-| **Python 3.14** | [`python/`](./python/) | `01-fundamentos`, `02-intermedio`, `03-poo` | ✅ Completado (Oleada 1) |
+| **Python 3.14** | [`python/`](./python/README.md) | `01-fundamentos`, `02-intermedio`, `03-poo` | ✅ Completado (Oleada 1) |
 | **JavaScript (ES2025+)** | [`javascript/`](./javascript/README.md) | `01-fundamentos`, `02-ecmascript-y-scope`, `03-arrays-y-estructuras`, `04-asincronismo`, `05-poo`, `06-testing` | ✅ Completado (Oleada 2) |
 | **TypeScript 6.0** | [`typescript/`](./typescript/README.md) | `01-fundamentos`, `02-tipado-avanzado-y-genericos`, `03-arquitectura-y-proyectos` | ✅ Completado (Oleada 3) |
 | **Backend Node.js 24** | [`backend-node/`](./backend-node/README.md) | `01-node-core-y-streams`, `02-http-y-arquitectura-rest`, `03-autenticacion-y-seguridad`, `04-graphql-y-crm` | ✅ Completado (Oleada 3) |
@@ -153,5 +153,7 @@ Todos los cursos siguen el mismo esquema base (plantilla en [`_templates/course-
 
 ---
 
-## Hoja de ruta futura: Portal web de estudio
-Toda la documentación de este repositorio está escrita en **Markdown estándar y navegable**, lista para publicarse gratuitamente en el futuro como sitio web académico con **GitHub Pages** (MkDocs Material o VitePress) sin reescribir contenido.
+## Portal web de estudio (GitHub Pages)
+Todo el contenido de este repositorio se publica automáticamente como portal web navegable con buscador, modo oscuro y diagramas Mermaid mediante **MkDocs Material + GitHub Actions**:
+
+* **Sitio en vivo:** [https://matiaswasiak.github.io/learning-lab/](https://matiaswasiak.github.io/learning-lab/)

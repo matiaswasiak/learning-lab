@@ -1,0 +1,130 @@
+site_name: Learning Lab — Matías Wasiak
+site_description: Base de conocimiento técnica, guías de ingeniería y proyectos ejecutables con tests.
+site_url: https://matiaswasiak.github.io/learning-lab/
+repo_url: https://github.com/matiaswasiak/learning-lab
+repo_name: matiaswasiak/learning-lab
+docs_dir: site_docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang: es
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Inicio: index.md
+  - Wiki de Ingeniería:
+      - wiki/README.md
+      - 01 — Git y GitHub: wiki/01-git-y-github/README.md
+      - 02 — Arquitectura y Calidad:
+          - wiki/02-arquitectura-y-calidad/README.md
+          - Arquitectura de Software: wiki/02-arquitectura-y-calidad/arquitectura-de-software.md
+          - Buenas Prácticas y SOLID: wiki/02-arquitectura-y-calidad/buenas-practicas-codigo.md
+      - 03 — CS, Algoritmos y Redes:
+          - wiki/03-cs-algoritmos-y-redes/README.md
+          - Redes Informáticas: wiki/03-cs-algoritmos-y-redes/redes-informaticas.md
+          - Algoritmos y Estructuras: wiki/03-cs-algoritmos-y-redes/algoritmos-y-estructuras.md
+          - Pensamiento Computacional y Lógica: wiki/03-cs-algoritmos-y-redes/pensamiento-computacional-y-logica.md
+      - 04 — Automatizaciones (n8n & RPA):
+          - wiki/04-automatizaciones/README.md
+          - Workflows con n8n e IA: wiki/04-automatizaciones/n8n-workflows-ia.md
+          - Análisis de Negocios en RPA: wiki/04-automatizaciones/rpa-analisis-de-negocios.md
+      - 05 — Web, JS Interno y React:
+          - wiki/05-web-js-y-react/README.md
+          - JavaScript Interno y Asincronismo: wiki/05-web-js-y-react/javascript-internals-y-asincronismo.md
+          - Frontend y Arquitectura CSS: wiki/05-web-js-y-react/frontend-y-arquitectura-css.md
+          - Diseño y Sistemas de Diseño: wiki/05-web-js-y-react/diseno-y-sistemas-de-diseno.md
+          - React a React 19: wiki/05-web-js-y-react/react-fundamentos-a-react19.md
+      - 06 — Otros Lenguajes (C, C++, PHP, Ruby):
+          - wiki/06-otros-lenguajes/README.md
+          - C23 y C++23: wiki/06-otros-lenguajes/c-y-cpp.md
+          - PHP 8.4 Moderno: wiki/06-otros-lenguajes/php-moderno.md
+          - Ruby 3.4 POO: wiki/06-otros-lenguajes/ruby-poo.md
+  - Tracks de Código:
+      - Python 3.14:
+          - python/README.md
+          - 01 — Fundamentos: python/01-fundamentos/README.md
+          - 02 — Intermedio: python/02-intermedio/README.md
+          - 03 — POO: python/03-poo/README.md
+      - JavaScript (ES2025):
+          - javascript/README.md
+          - 01 — Fundamentos: javascript/01-fundamentos/README.md
+          - 02 — ECMAScript y Scope: javascript/02-ecmascript-y-scope/README.md
+          - 03 — Arrays y Estructuras: javascript/03-arrays-y-estructuras/README.md
+          - 04 — Asincronismo: javascript/04-asincronismo/README.md
+          - 05 — POO: javascript/05-poo/README.md
+          - 06 — Testing: javascript/06-testing/README.md
+      - TypeScript 6.0:
+          - typescript/README.md
+          - 01 — Fundamentos: typescript/01-fundamentos/README.md
+          - 02 — Genéricos y Tipado Avanzado: typescript/02-tipado-avanzado-y-genericos/README.md
+          - 03 — Arquitectura y Proyectos: typescript/03-arquitectura-y-proyectos/README.md
+      - Backend Node.js 24:
+          - backend-node/README.md
+          - 01 — Node Core y Streams: backend-node/01-node-core-y-streams/README.md
+          - 02 — HTTP y REST (Chat API): backend-node/02-http-y-arquitectura-rest/README.md
+          - 03 — Autenticación y Seguridad: backend-node/03-autenticacion-y-seguridad/README.md
+          - 04 — GraphQL y CRM: backend-node/04-graphql-y-crm/README.md
+      - Frontend Web:
+          - frontend-web/README.md
+          - 01 — HTML5 Semántico y a11y: frontend-web/01-html5-semantico-y-accesibilidad/README.md
+          - 02 — Grid y Container Queries: frontend-web/02-layout-moderno-grid-flexbox-y-container-queries/README.md
+          - 03 — Arquitectura CSS y Sass: frontend-web/03-arquitectura-css-animaciones-y-preprocesadores/README.md
+      - Frameworks:
+          - frameworks/README.md
+          - 01 — React 19: frameworks/01-react-19/README.md
+          - 02 — Next.js App Router: frameworks/02-nextjs-app-router/README.md
+          - 03 — React Native & Expo: frameworks/03-react-native-expo/README.md
+          - 04 — Three.js 3D: frameworks/04-threejs-3d/README.md
+      - Java 25 LTS:
+          - java/README.md
+          - 01 — Fundamentos y POO: java/01-fundamentos-y-poo/README.md
+          - 02 — Estructuras de Datos: java/02-estructuras-de-datos/README.md
+          - 03 — Caja Registradora: java/03-caja-registradora/README.md
+      - Bootcamp SoyHenry:
+          - bootcamp-henry/README.md
+          - 01 — Algoritmos y Fundamentos: bootcamp-henry/01-algoritmos-y-fundamentos/README.md
+          - 02 — PI-Pokemon: bootcamp-henry/02-pi-pokemon/README.md
+  - Gobernanza: AGENTS.md

@@ -49,3 +49,5 @@ target/
 **/output/*.png
 **/temp_*.txt
 **/temp_*.csv
+site_docs/
+site/
