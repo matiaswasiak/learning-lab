@@ -19,6 +19,7 @@ Diseñado como **fuente de verdad técnica** alineada con la documentación ofic
 | **Frameworks** | [`frameworks/`](./frameworks/README.md) | `01-react-19`, `02-nextjs-app-router`, `03-react-native-expo`, `04-threejs-3d` | ✅ Completado (Oleada 4) |
 | **Java 25 LTS** | [`java/`](./java/README.md) | `01-fundamentos-y-poo`, `02-estructuras-de-datos`, `03-caja-registradora` | ✅ Completado (Oleada 5) |
 | **Bootcamp SoyHenry** | [`bootcamp-henry/`](./bootcamp-henry/README.md) | `01-algoritmos-y-fundamentos`, `02-pi-pokemon` (proyecto final individual) | ✅ Completado (Oleada 5) |
+| **Wiki de Ingeniería** | [`wiki/`](./wiki/README.md) | `01-git-y-github`, `02-arquitectura-y-calidad`, `04-automatizaciones` *(Tanda A)* | 🚧 En progreso (Tanda A) |
 | **Docker** | [`docker/`](./docker/) | Contenedores, Multi-stage builds, Docker Compose, Redes | 🗺️ Futuro |
 | **AWS & Cloud** | [`aws/`](./aws/) | IAM, S3, Lambda, Redes, Infraestructura como Código | 🗺️ Futuro |
 
