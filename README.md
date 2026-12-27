@@ -3,6 +3,8 @@
 Repositorio vivo de aprendizaje, notas estructuradas y proyectos prácticos de **Matías Wasiak**.  
 Diseñado como **fuente de verdad técnica** alineada con la documentación oficial vigente de cada lenguaje y herramienta, con código ejecutable, arquitectura limpia y tests unitarios.
 
+> **Note for English-speaking visitors:** This repository's study guides, technical wiki, and web portal ([matiaswasiak.github.io/learning-lab](https://matiaswasiak.github.io/learning-lab/)) are written in **Spanish**.
+
 > **Nota para colaboradores y agentes de IA:** antes de agregar o modificar cualquier curso, leer obligatoriamente [`AGENTS.md`](./AGENTS.md).
 
 ---
